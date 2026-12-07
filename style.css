@@ -5,6 +5,9 @@ body{
     margin: 0;
     font-family: 'Times New Roman', Times, serif;
 }
+p{
+    font-size: 25px;
+}
 h1{
     color: aliceblue;
     background-color: blue;
@@ -14,6 +17,7 @@ h1{
     align-self: center;
     text-align: center;
     font-size: 50px;
+    font-family: 'Courier New', Courier, monospace;
 }
 .top-bar{
     margin: 0;
@@ -24,6 +28,7 @@ h1{
     padding: 15px 30px;
     position: sticky;
     top : 0;
+    font-family: 'Courier New', Courier, monospace;
 }
 .top-bar a{
     color: aliceblue;
@@ -33,5 +38,40 @@ h1{
     background-color: rgb(20, 20, 197);
     padding: 8px 12px;
     box-shadow: 0 4px 10px aqua;
+    transition: transform 0.3s ease;
 }
-
+.top-bar a :hover{
+    transform: scale(1.05);
+}
+h2{
+    font-size: 35px;
+    font-family: 'Courier New', Courier, monospace;
+    border-radius: 10px;
+    background-color: aqua;
+    padding: 8px 12px;
+    box-shadow: 0 4px 10px rgb(104, 137, 137);
+}
+.theskills{
+    display: flex;
+    gap: 10px;
+    transition: transform 0.3s ease;
+}
+.firstskill , .secondskill , .thirdskill {
+    background-color: aqua;
+    border-radius: 10px;
+    padding: 8px 10px;
+    flex: 1;
+    min-width: 250px;
+    box-shadow: 0 4px 10px rgb(104, 137, 137);
+    margin: 10px;
+    transition: transform 0.3s ease;
+}
+.theskills h3{
+    font-size: x-large;
+}
+.theskills ul, p{
+    font-size: 25px;
+}
+.theskills :hover{
+    transform: scale(1.05);
+}
