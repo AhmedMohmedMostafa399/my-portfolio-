@@ -1,27 +1,32 @@
 html{
     scroll-behavior: smooth;
+    zoom: 1.4;
 }
 body{
-    margin: 0;
-    font-family: 'Times New Roman', Times, serif;
+    margin: 1;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #0f172a;
+    color: #e2e8f0;
 }
 p{
-    font-size: 25px;
+    font-size: 18px;
+    line-height: 1.6;
 }
 h1{
-    color: aliceblue;
-    background-color: blue;
+    color: #38bdf8;
+    background-color: #020617;
     margin: 0;
     align-content: center;
     align-items: center;
     align-self: center;
     text-align: center;
-    font-size: 50px;
+    padding: 20px 0;
+    font-size: 45px;
     font-family: 'Courier New', Courier, monospace;
 }
 .top-bar{
     margin: 0;
-    background-color: blue;
+    background-color: #020617;
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -29,35 +34,42 @@ h1{
     position: sticky;
     top : 0;
     font-family: 'Courier New', Courier, monospace;
+    flex-wrap: wrap;
 }
 .top-bar a{
-    color: aliceblue;
-    font-size: xx-large;
+    color: #e2e8f0;
+    font-size: 20px;
     text-decoration: none;
     border-radius: 5px;
-    background-color: rgb(20, 20, 197);
+    background-color: #1e293b;
     padding: 8px 12px;
     box-shadow: 0 4px 10px aqua;
     transition: transform 0.3s ease;
 }
-.top-bar a :hover{
+.top-bar a:hover{
     transform: scale(1.05);
+    background-color: #38bdf8;
+    color: #0f172a;
 }
 h2{
     font-size: 35px;
     font-family: 'Courier New', Courier, monospace;
     border-radius: 10px;
-    background-color: aqua;
-    padding: 8px 12px;
+    color: #38bdf8;
+    padding: 12px;
+    border-left: 4px solid #38bdf8;
+    border-top: 4px solid #38bdf8;
     box-shadow: 0 4px 10px rgb(104, 137, 137);
+    transform: all 0.3s ease;
 }
 .theskills{
     display: flex;
-    gap: 10px;
+    gap: 15px;
     transition: transform 0.3s ease;
+    flex-wrap: wrap;
 }
 .firstskill , .secondskill , .thirdskill {
-    background-color: aqua;
+    background-color: #1e293b;
     border-radius: 10px;
     padding: 8px 10px;
     flex: 1;
@@ -67,11 +79,36 @@ h2{
     transition: transform 0.3s ease;
 }
 .theskills h3{
-    font-size: x-large;
+    font-size: 22px;
+    color: #38bdf8;
+}
+h2:hover{
+    transform: scale(1.02);
 }
 .theskills ul, p{
-    font-size: 25px;
+    font-size: 18px;
 }
-.theskills :hover{
+.firstskill:hover , .secondskill:hover , .thirdskill:hover{
     transform: scale(1.05);
+    border-color: #38bdf8;
+}
+#Contact a{
+    color: #38bdf8;
+    text-decoration: none;
+    border-color:#38bdf8 ;
+    background-color: 1e293b;
+    font-size: large;
+    font-family: 'Courier New', Courier, monospace;
+    margin: 10px;
+    border: 1px solid #38bdf8;
+    border-radius: 5px;
+    padding: 8px 12px;
+    display: inline-block;
+    transform: all 0.3 ease;
+}
+
+#Contact a:hover{
+    transform: scale(1.02);
+    color: #0f172a;
+    background-color: #38bdf8;
 }
